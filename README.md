@@ -1,1 +1,1 @@
-# student-study-habits-dashboard.
+# student-study-habits-dashboard
